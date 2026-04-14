@@ -1,0 +1,13 @@
+:root {
+  --primary-color: rgb(39, 24, 24);
+  --text-color: rgb(156, 134, 134);
+}
+
+body {
+  background: var(--primary-color);
+  color: var(--text-color);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

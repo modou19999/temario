@@ -7,3 +7,17 @@ NodeJS
 Express
 APIs REST
 CRUD
+
+- que instalar
+- paso a paso
+- que archivos o documentos crear
+- desde el principio
+
+pasos para instalar
+
+- node lo tengo ver version node -v
+  npm -v
+
+- package... npm init -y
+
+- Express... npm install express
