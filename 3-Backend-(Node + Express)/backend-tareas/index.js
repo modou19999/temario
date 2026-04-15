@@ -1,20 +1,9 @@
-const express = require("express");
+/** @format */
 
-const app = express();
-app.use(express.json()); // permite leer JSON
+const app = require("./app");
 
-app.listen(1999, () => {
-  console.log("Servidor escuchando en el puerto 1999");
+const PORT = 1999;
+
+app.listen(PORT, () => {
+  console.log(`Servidor corriendo en http://localhost:${PORT}`);
 });
-
-app.get("/", (req, res) => {
-  res.send("Hola mundo backend!");
-});
-
-app.get("/api", (req, res) => {
-  res.json({ mensaje: "Hola mundo API!" });
-});
-
-// app.get() → leer datos
-// res.send() → texto
-// res.json() → APIs
