@@ -8,3 +8,5 @@ dia 1
 dia 2
 
 - Backend (api)
+- pgAdmin
+- https://www.youtube.com/watch?v=gEJcMrk3E-Q&list=PLgqdACsQ8US2DCzQVrdZDZCTtTFHMY0as
