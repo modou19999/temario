@@ -192,3 +192,68 @@
 
   console.log(nombres);
 }
+
+{
+  // Tipos: string, number, boolean, array, object, funciones
+
+  const user1 = ["Pape", 30, true];
+  console.log(user1[(0, 1, 2)]);
+
+  const user2 = {
+    name: "Luisa",
+    age: 30,
+    identificación: false,
+  };
+  console.log(user2);
+  // console.log(user2.name);
+  // console.log(user2.age);
+  // console.log(user2.identificación);
+}
+
+// filter y map
+{
+  // map:
+  //  sirve para crear un nuevo array transformando los valores.
+
+  // ARRAY
+  const números = [1, 2, 3];
+  const dobles = números.map((n) => n * 2);
+  // recorre cada número
+  // lo multiplica por 2
+  // devuelve un nuevo array
+  console.log(dobles);
+
+  // OBJETOS
+  const usuarios = [
+    { nombre: "Pepe", edad: 18 },
+    { nombre: "Paula", edad: 21 },
+  ];
+
+  const nombres = usuarios.map((u) => u.nombre);
+  const edades = usuarios.map((u) => u.edad);
+  // Extrae solo una propiedad
+  console.log(nombres);
+  console.log(edades);
+}
+
+{
+  // filter
+  // sirve para crear un nuevo array con solo los valores que cumplen una condición.
+
+  const números = [1, 2, 3, 4, 5, 6];
+
+  const pares = números.filter((n) => n % 2 === 0);
+  // recorre cada número
+  // si el número es par (resto 0 al dividir por 2)
+  console.log(pares);
+
+  // objetos
+  const usuarios = [
+    { nombre: "Marta", edad: 22 },
+    { nombre: "Monica", edad: 31 },
+    { nombre: "Maria", edad: 17 },
+  ];
+
+  const mayores = usuarios.filter((u) => u.edad >= 18);
+  console.log(mayores);
+}
