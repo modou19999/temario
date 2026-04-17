@@ -12,3 +12,17 @@ Métodos (map, filter…)
 Asincronía (promesas, async/await)
 
 👉 Esto es lo MÁS importante del curso.
+
+- Si quieres modificar datos → usa map
+- Si quieres quedarte con algunos → usa filter
+
+---
+
+- el examen es hacer un crud con las 4 conceptos toca practicar este fin de
+aprender como configurar 
+- slint
+- package.json
+- tsconfig.ts
+- .env y .env.sample
+- src
+- 

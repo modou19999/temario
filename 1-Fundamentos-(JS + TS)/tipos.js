@@ -33,6 +33,43 @@
     console.log("Hola mundo");
   }
   saludar();
+
+  // map sobre array
+  const números = [1, 2, 3, 4, 5, 6];
+  const pares = números.map((p) => p * 2);
+  console.log(`linea 42 map: ${pares}`);
+
+  // filter sobre array
+  const cuentas = [2, 4, 7, 9];
+  const impares = cuentas.filter((c) => c % 2 === 1);
+  console.log(`linea 45 filter: ${impares}`);
+
+  // find sobre array
+  const usuarios = [
+    { id: 1, nombre: "Pepe", edad: 18 },
+    { id: 2, nombre: "Paula", edad: 21 },
+  ];
+  const usuario = usuarios.find((u) => u.id === 2);
+  console.log(`linea 48 find: ${usuario.nombre}`);
+
+  // // // // // // // ASINCRONÍA
+
+  // PROMESAS
+  const promesa = new Promise((resolve, reject) => {
+    setTimeout(() => {
+      resolve("Datos cargados");
+    }, 1000);
+  });
+  promesa.then((data) => console.log(data));
+
+  // ASYNC AWAIT
+  // await espera el resultado
+  // async permite usar await
+  const obtenerDatos = async () => {
+    const respuesta = await fetch("https://api.com/datos");
+    const datos = await respuesta.json();
+    console.log(datos);
+  };
 }
 
 {
@@ -54,125 +91,6 @@
   console.log(empresa.nombre);
   console.log(empresa.edad);
 }
-
-// {BLOQUE 1 – JavaScript (1h)
-// ⏱️ 0–15 min → Variables y tipos básicos
-
-// 👉 Qué necesitas entender:
-
-// let vs const
-// Tipos: string, number, boolean, array, object
-// let nombre = "Juan";
-// const edad = 25;
-
-// let activo = true;
-// let lista = [1, 2, 3];
-// let persona = { nombre: "Ana", edad: 30 };
-
-// ✔️ Clave:
-
-// Usa const por defecto
-// Usa let solo si vas a cambiar el valor
-
-// 🧠 Mini práctica:
-
-// // Crea una variable con tu nombre
-// // Crea un array con 3 comidas
-// // Crea un objeto con nombre y edad
-// ⏱️ 15–30 min → Funciones
-
-// 👉 Tipos importantes:
-
-// Función normal
-// function saludar(nombre) {
-//   return "Hola " + nombre;
-// }
-// Arrow function (MUY usada)
-// const saludar = (nombre) => {
-//   return "Hola " + nombre;
-// };
-
-// 👉 versión corta:
-
-// const saludar = nombre => "Hola " + nombre;
-
-// 🧠 Mini práctica:
-
-// // Función que reciba un número y devuelva el doble
-// // Función que reciba un nombre y diga "Hola X"
-// ⏱️ 30–45 min → Arrays + métodos clave
-
-// 👉 Este bloque es MUY importante (se usa siempre)
-
-// map (transformar)
-// const numeros = [1, 2, 3];
-
-// const dobles = numeros.map(n => n * 2);
-// // [2, 4, 6]
-// filter (filtrar)
-// const numeros = [1, 2, 3, 4];
-
-// const pares = numeros.filter(n => n % 2 === 0);
-// // [2, 4]
-// find (encontrar uno)
-// const usuarios = [{id: 1}, {id: 2}];
-
-// const user = usuarios.find(u => u.id === 2);
-
-// 🧠 Mini práctica:
-
-// const precios = [10, 20, 30, 40];
-
-// // 1. Crear array con precios con IVA (x1.21)
-// // 2. Filtrar precios mayores a 25
-// ⏱️ 45–60 min → Asincronía (básico pero clave)
-
-// 👉 Concepto:
-// JavaScript no espera → usa promesas
-
-// Promesa
-// const promesa = new Promise((resolve, reject) => {
-//   setTimeout(() => {
-//     resolve("OK");
-//   }, 1000);
-// });
-// async / await (forma moderna)
-// const obtenerDatos = async () => {
-//   const respuesta = await fetch("https://api.com/datos");
-//   const data = await respuesta.json();
-//   return data;
-// };
-
-// ✔️ Clave:
-
-// await = espera resultado
-// solo dentro de async
-
-// 🧠 Mini práctica:
-
-// // Crea una función async que devuelva un string después de 1 segundo
-// 🧩 Mini reto final (muy importante)
-
-// Intenta hacer esto:
-
-// const usuarios = [
-//   { nombre: "Ana", edad: 20 },
-//   { nombre: "Luis", edad: 30 },
-//   { nombre: "Marta", edad: 25 }
-// ];
-
-// // 1. Filtra mayores de 25
-// // 2. Devuelve solo los nombres
-// 🚀 Si te sobra tiempo (opcional)
-// forEach
-// destructuring:
-// const { nombre } = persona;
-
-// Si quieres, en el siguiente bloque hacemos:
-// 👉 DOM + eventos (JavaScript en páginas web)
-
-// O también puedo:
-// 👉 corregirte los ejercicios que hagas ahora 👍}
 
 // Practicas libre como if bucles for y de mas
 {
@@ -256,4 +174,20 @@
 
   const mayores = usuarios.filter((u) => u.edad >= 18);
   console.log(mayores);
+}
+
+{
+  // filter y map juntos
+
+  const usuarios = [
+    "desde aquí",
+    { nombre: "Ana", edad: 20 },
+    { nombre: "Jordy", edad: 16 },
+    { nombre: "Luna", edad: 17 },
+    { nombre: "Carlota", edad: 25 },
+  ];
+
+  const resultado = usuarios.filter((u) => u.edad >= 18).map((u) => u.nombre);
+
+  console.log(resultado);
 }
